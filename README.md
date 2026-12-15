@@ -1,68 +1,74 @@
-![Parameswar Das — Full-Stack Developer](banner.svg)
+<div align="center">
 
-I build production web and mobile applications, with a focus on AI-powered features
-and real-time 3D. Currently at **Tiqo Technology**.
+![Parameswar Das — Full-Stack, 3D WebGL & Edge Infrastructure Engineer](assets/banner.svg)
 
-**🟢 Available for freelance and contract work** — part-time engagements welcome.
-Reach me at [pdas87683@gmail.com](mailto:pdas87683@gmail.com).
+<br/>
 
----
+![Production Engineering Metrics](assets/metrics.svg)
 
-## What I work on
+<br/>
 
-**AI integration** — Retrieval-augmented chat systems using vector databases
-(Pinecone, Chroma) with OpenAI and Perplexity APIs. Built context-aware conversation
-memory and cut API costs 35% through caching and prompt optimization.
+[![Email](https://img.shields.io/badge/Email-pdas87683%40gmail.com-e8c476?style=for-the-badge&logo=gmail&logoColor=07090f)](mailto:pdas87683@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dasparameswar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dasparameswar)
+[![KAIROS](https://img.shields.io/badge/KAIROS_SaaS-Live-34d399?style=for-the-badge&logo=cloudflare&logoColor=07090f)](https://kairosleadss.com)
+[![Aurora AI](https://img.shields.io/badge/Aurora_AI-Live-7dd3fc?style=for-the-badge&logo=cloudflareworkers&logoColor=07090f)](https://aurora.kairosleadss.com)
+[![Wanderly](https://img.shields.io/badge/Wanderly-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=07090f)](https://wanderly-travel-das.netlify.app/)
+[![AI Decor 3D](https://img.shields.io/badge/AI_Decor_3D-WebGL-f472b6?style=for-the-badge&logo=threedotjs&logoColor=07090f)](https://aidecorauto.netlify.app/)
 
-**Real-time 3D** — Face and hand pose tracking with MediaPipe, rendered at 60fps.
-Custom Kotlin modules for native Android performance, plus Three.js on the web.
-
-**Mobile** — Shipped 7 apps to the Play Store and App Store across two companies.
-500K+ combined downloads, 4.5+ average rating, 95% code shared between platforms.
-
-**Performance** — This is where I spend most of my time. Recent wins: 40% faster
-page loads via code splitting, 25% smaller bundles, 50% faster deploys with Docker
-and CI/CD.
+</div>
 
 ---
 
-## Experience
+Full-Stack Engineer with **3+ years** shipping production web platforms, **500K+ mobile downloads**, **60fps 3D & MediaPipe pipelines**, **desktop/browser IDEs**, and **Cloudflare edge infrastructure** — based in **Hyderabad, India (`UTC+5:30`)** and open for select freelance & architecture consulting (`10–20 hrs/week`).
 
-| Role | Company | Focus |
+### Live Systems Running Today
+
+| Platform | Architecture & Purpose | Live URL |
 |---|---|---|
-| Full-Stack Developer | **Tiqo Technology** | AI systems, 3D avatars, Docker/CI-CD |
-| React.js Developer | **Curamatrix Healthcare** | Healthcare web apps, 10K+ monthly users |
-| React Native Developer | **CIYA Technology** | Logistics & fuel tracking apps, offline-first |
-
-> Most of my production work lives in private company repositories. The public repos
-> here are personal projects — I'm currently rebuilding my open-source presence, so
-> expect this list to grow.
-
----
-
-## Tech
-
-**Frontend** React · React Native · JavaScript (ES6+) · Three.js · Tailwind CSS · Material UI
-
-**Backend** Node.js · Python · REST APIs · SQLite · Pinecone · Chroma
-
-**Mobile** React Native · Kotlin · MediaPipe · Android Studio
-
-**AI/ML** OpenAI API · Perplexity API · TensorFlow.js · RAG pipelines · SearXNG
-
-**DevOps** Docker · GitHub Actions · CI/CD · Linux · Netlify
+| **KAIROS Leads & Studio** | Cloudflare Workers, D1 SQLite, scheduled analysis crons & Worker RPC | [kairosleadss.com](https://kairosleadss.com) · [studio](https://studio.kairosleadss.com) · [app](https://app.kairosleadss.com) |
+| **Aurora AI Edge Engine** | Multi-provider LLM gateway & quota-aware routing on APAC D1 + React | [aurora.kairosleadss.com](https://aurora.kairosleadss.com) |
+| **Wanderly Travel** | Multi-currency global explorer & interactive itinerary planner | [wanderly-travel-das.netlify.app](https://wanderly-travel-das.netlify.app/) |
+| **AI Decor 3D** | Interactive Three.js venue, stage lighting & blueprint pitch suite | [aidecorauto.netlify.app](https://aidecorauto.netlify.app/) |
+| **Amore Café & H Group** | Production restaurant ordering + animated group web showcase | [amore-cafe-demo.netlify.app](https://amore-cafe-demo.netlify.app/) · [hgroup-profile.netlify.app](https://hgroup-profile.netlify.app/) |
+| **CareerOS & Cohors AI** | Multi-portal Next.js + NestJS + PostgreSQL education & staffing SaaS | [career.opulentvidya.com](https://career.opulentvidya.com) · [cohors.hctpl.net](https://cohors.hctpl.net) |
 
 ---
 
-## Currently
+### Core Architecture Pillars
 
-- Building a RAG chat application with document ingestion and source citations
-- Exploring WebGPU for browser-based 3D rendering
-- Open to freelance work in AI integration, React, and React Native
+<div align="center">
+
+![6 Engineering Architecture Pillars](assets/systems.svg)
+
+</div>
 
 ---
 
-## Contact
+### Engineering Track Record
 
-[![Email](https://img.shields.io/badge/Email-pdas87683@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pdas87683@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dasparameswar-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dasparameswar)
+| Role | Company | Period | Production Impact |
+|---|---|---|---|
+| **Full-Stack Developer** | **Tiqo Technology** | Current | `6+` React/Node apps (`40%` faster loads) · `60fps` MediaPipe + Kotlin 3D Avatar · `3` Android apps (`4.5+★`) · Pinecone/Chroma RAG (`-35% API cost`) · Docker CI/CD (`-50% deploy time`) · 3D MapLibre/PMTiles, Eclipse Theia/Monaco IDEs & PySide6 telemetry |
+| **React.js Developer** | **Curamatrix Healthcare** | 1 Year | Patient healthcare portals serving `10,000+` monthly users · reusable UI system (`-30%` dev time) · code splitting & lazy loading (`-25%` bundle size) |
+| **React Native Developer** | **CIYA Technology** | 1 Year | `4` production iOS/Android logistics & fuel apps (`500K+` downloads) · real-time GPS & offline-first sync · `95%` shared codebase |
+
+<details>
+<summary><strong>Education, Certifications & Technical Stack (ISBM Pune · 8.94/10.0 CGPA)</strong></summary>
+
+- **B.Tech. Computer Science** — *International School of Business & Media (ISBM), Pune* (`2019–2023`, **`8.94 / 10.0 CGPA`**)
+  - Coursework: Data Structures, Web Development, Mobile Application Development, Database Management, Advanced JavaScript, System Design
+- **Certifications:**
+  - Machine Learning Using Python — *ISBM College (Oct 2022)*
+  - AI, ML, Big Data — *Pune Institute of Computer Technology (2021)*
+  - CI/CD & DevOps Fundamentals *(Jan 2023)*
+  - Cybersecurity Awareness Program *(Jan 2023)*
+
+**Tech Stack:**
+- **Frontend & 3D:** `React` · `Next.js` · `TypeScript` · `Svelte` · `Three.js` · `MapLibre GL` · `Tailwind CSS`
+- **Backend & Edge:** `Node.js` · `NestJS` · `Cloudflare Workers & D1` · `Python (PySide6)` · `PostgreSQL / Prisma` · `SQLite` · `Pinecone / Chroma`
+- **Mobile & Desktop:** `React Native (Expo)` · `Kotlin (Android)` · `Electron` · `Eclipse Theia / Monaco` · `MediaPipe` · `MQTT`
+- **Infra & Ops:** `Docker & Compose` · `GitHub Actions CI/CD` · `nginx / Caddy` · `Stalwart Mail (JMAP/SMTP/IMAP)` · `PM2` · `Lerna / pnpm`
+
+</details>
+
+> **Note on repositories:** Most production enterprise systems (3D geospatial mapping, Electron/Theia IDEs, desktop automation suites, multi-portal SaaS, and personal Cloudflare SaaS platforms) live in **private** personal or organization repositories. All live deployments linked above are running in production today.
