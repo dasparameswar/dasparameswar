@@ -1,6 +1,6 @@
 <div align="center">
 
-![Parameswar Das — Full-Stack, 3D WebGL & Edge Infrastructure Engineer](assets/banner.svg)
+![Parameswar Das — Full-Stack, 3D WebGL & Edge Infrastructure Engineer](assets/hero-banner.png)
 
 <br/>
 
